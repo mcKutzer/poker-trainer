@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #0a1628;
+  color: #e2e8f0;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0f1f35; }
+::-webkit-scrollbar-thumb { background: #2d4a6e; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3d6494; }
